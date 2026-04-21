@@ -339,12 +339,6 @@ a:hover {
         gap: 20px;
     }
     
-    .heart1, .heart2, .heart3, .heart4, 
-    .heart5, .heart6, .heart7, .heart8,
-    .heart9, .heart10, .heart11, .heart12,
-    .heart13, .heart14 {
-        animation: floatHeart 3s ease-in-out infinite;
-    }
     
     .heart1 { font-size: 30px; }
     .heart2 { font-size: 20px; }
@@ -379,13 +373,6 @@ a:hover {
     
     a {
         font-size: 28px;
-    }
-    
-    .heart1, .heart2, .heart3, .heart4, 
-    .heart5, .heart6, .heart7, .heart8,
-    .heart9, .heart10, .heart11, .heart12,
-    .heart13, .heart14 {
-        animation-duration: 2.5s;
     }
     
     .heart1 { font-size: 22px; }
