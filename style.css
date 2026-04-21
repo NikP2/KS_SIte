@@ -1,0 +1,500 @@
+body {
+    background-color: rgb(221, 139, 177);
+}
+
+.pictures {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 80px;
+    color: white;
+    text-align: center;
+    font-weight: 800;
+    transition: all 0.5s ease-in-out;
+    cursor: default;
+    width: 100%;
+    font-family: 'Send Flowers';
+}
+
+
+h1:hover {
+    color: transparent;
+    position: relative;
+}
+
+h1:hover::before {
+    content: "♡ Ksunyasha ♡";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    color: #fff;
+    font-size: 100px;
+    text-shadow: 0 0 20px #ff6699, 0 0 40px #ff99bb;
+    opacity: 0;
+    animation: smoothAppear 1s ease-in-out forwards;
+}
+
+@keyframes smoothAppear {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+.item {
+    width: 200px;
+    height: 200px;
+    border-radius: 40px;
+    transition: 0.3s ease-in-out;
+    background-color: rgba(0, 0, 0, 0.39);
+
+}
+
+
+.item:hover {
+    transform: scale(1.2);
+    border-radius: 100%;
+}
+
+li {
+    list-style: none;
+    transition: 0.5s ease-in-out;
+    font-family: 'Send Flowers';
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 50px;
+    transition: 0.3s;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+a:hover {
+    color: rgb(181, 114, 145);
+    text-shadow: 0px 0px 10px white;
+}
+
+.pos1 {
+    position: absolute;
+    left: 10%;
+    top: 50%;
+    transform: translate(-10% , -50%);
+}
+.pos2 {
+    position: absolute;
+    left: 40%;
+    top: 70%;
+    transform: translate(-40% , -70%);
+}
+.pos3 {
+    position: absolute;
+    left: 80%;
+    top: 55%;
+    transform: translate(-80% , -55%);
+}
+
+
+.heart1, .heart2, .heart3, .heart4, 
+.heart5, .heart6, .heart7, .heart8,
+.heart9, .heart10, .heart11, .heart12,
+.heart13, .heart14 {
+    position: absolute;
+    color: rgb(238, 143, 190);
+    filter: drop-shadow(0 0 10px rgba(234, 110, 141, 0.8));
+    z-index: 100;
+    pointer-events: none;
+    animation: floatHeart 4s ease-in-out infinite, glow 2s ease-in-out infinite;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.7;
+    }
+    50% {
+        transform: translateY(-40px) rotate(15deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.7;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 5px #ff3366, 0 0 10px #ff6699;
+    }
+    50% {
+        text-shadow: 0 0 15px #ff6699, 0 0 25px #ff99bb;
+    }
+}
+
+.heart1 { font-size: 45px; animation-duration: 5s; }
+.heart2 { font-size: 28px; animation-duration: 4s; animation-delay: 0.5s; }
+.heart3 { font-size: 52px; animation-duration: 6s; animation-delay: 1s; }
+.heart4 { font-size: 22px; animation-duration: 3.5s; animation-delay: 0.2s; }
+.heart5 { font-size: 38px; animation-duration: 5.5s; animation-delay: 1.5s; }
+.heart6 { font-size: 32px; animation-duration: 4.5s; animation-delay: 0.8s; }
+.heart7 { font-size: 48px; animation-duration: 5.8s; animation-delay: 2s; }
+.heart8 { font-size: 26px; animation-duration: 3.8s; animation-delay: 1.2s; }
+.heart9 { font-size: 55px; animation-duration: 6.2s; animation-delay: 0.3s; }
+.heart10 { font-size: 35px; animation-duration: 4.2s; animation-delay: 1.8s; }
+.heart11 { font-size: 42px; animation-duration: 5.3s; animation-delay: 0.7s; }
+.heart12 { font-size: 29px; animation-duration: 4.8s; animation-delay: 2.2s; }
+.heart13 { font-size: 50px; animation-duration: 5.9s; animation-delay: 1.4s; }
+.heart14 { font-size: 33px; animation-duration: 4.3s; animation-delay: 0.9s; }
+
+
+.heart1 {
+    top: 5%;
+    left: 5%;
+}
+
+.heart2 {
+    top: 10%;
+    right: 8%;
+}
+
+.heart3 {
+    top: 60%;
+    left: 12%;
+}
+
+.heart4 {
+    top: 75%;
+    right: 15%;
+}
+
+.heart5 {
+    top: 40%;
+    left: 85%;
+}
+
+.heart6 {
+    top: 85%;
+    left: 45%;
+}
+
+.heart7 {
+    top: 80%;
+    left: 70%;
+}
+
+.heart8 {
+    top:50%;
+    left: 50%;
+}
+
+.heart9 {
+    top: 80%;
+    left: 20%;
+}
+
+.heart10 {
+    top: 90%;
+    right: 5%;
+}
+
+.heart11 {
+    top: 10%;
+    right: 25%;
+}
+
+.heart12 {
+    top: 13%;
+    left: 20%;
+}
+
+.heart13 {
+    top: 70%;
+    left: 55%;
+}
+
+.heart14 {
+    top: 45%;
+    right: 70%;
+}
+
+
+
+@media screen and (max-width: 1024px) {
+    h1 {
+        font-size: 60px;
+    }
+    
+    a {
+        font-size: 40px;
+    }
+    
+    .item {
+        width: 150px;
+        height: 150px;
+        border-radius: 30px;
+    }
+    
+    .pos1 {
+        left: 5%;
+        top: 45%;
+        transform: translate(-5%, -45%);
+    }
+    
+    .pos2 {
+        left: 45%;
+        top: 75%;
+        transform: translate(-45%, -75%);
+    }
+    
+    .pos3 {
+        left: 85%;
+        top: 50%;
+        transform: translate(-85%, -50%);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+    
+    h1 {
+        font-size: 40px;
+        padding: 0 15px;
+    }
+    
+    h1:hover::before {
+        font-size: 50px;
+        white-space: nowrap;
+    }
+    
+    .pictures {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-top: 30px;
+    }
+    
+    .item {
+        width: 120px;
+        height: 120px;
+        border-radius: 25px;
+    }
+    
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+    
+    a {
+        font-size: 35px;
+    }
+    
+    li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .pos1 {
+        position: static;
+        transform: none;
+        text-align: center;
+        margin: 20px auto;
+    }
+    
+    .pos2 {
+        position: static;
+        transform: none;
+        text-align: center;
+        margin: 20px auto;
+    }
+    
+    .pos3 {
+        position: static;
+        transform: none;
+        text-align: center;
+        margin: 20px auto;
+    }
+    
+    .pictures {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .heart1, .heart2, .heart3, .heart4, 
+    .heart5, .heart6, .heart7, .heart8,
+    .heart9, .heart10, .heart11, .heart12,
+    .heart13, .heart14 {
+        animation: floatHeart 3s ease-in-out infinite;
+    }
+    
+    .heart1 { font-size: 30px; }
+    .heart2 { font-size: 20px; }
+    .heart3 { font-size: 35px; }
+    .heart4 { font-size: 18px; }
+    .heart5 { font-size: 28px; }
+    .heart6 { font-size: 24px; }
+    .heart7 { font-size: 32px; }
+    .heart8 { font-size: 22px; }
+    .heart9 { font-size: 38px; }
+    .heart10 { font-size: 26px; }
+    .heart11 { font-size: 30px; }
+    .heart12 { font-size: 20px; }
+    .heart13 { font-size: 34px; }
+    .heart14 { font-size: 25px; }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+    
+    h1:hover::before {
+        font-size: 35px;
+    }
+    
+    .item {
+        width: 90px;
+        height: 90px;
+        border-radius: 20px;
+    }
+    
+    a {
+        font-size: 28px;
+    }
+    
+    .heart1, .heart2, .heart3, .heart4, 
+    .heart5, .heart6, .heart7, .heart8,
+    .heart9, .heart10, .heart11, .heart12,
+    .heart13, .heart14 {
+        animation-duration: 2.5s;
+    }
+    
+    .heart1 { font-size: 22px; }
+    .heart2 { font-size: 16px; }
+    .heart3 { font-size: 26px; }
+    .heart4 { font-size: 14px; }
+    .heart5 { font-size: 20px; }
+    .heart6 { font-size: 18px; }
+    .heart7 { font-size: 24px; }
+    .heart8 { font-size: 16px; }
+    .heart9 { font-size: 28px; }
+    .heart10 { font-size: 19px; }
+    .heart11 { font-size: 22px; }
+    .heart12 { font-size: 15px; }
+    .heart13 { font-size: 25px; }
+    .heart14 { font-size: 18px; }
+}
+
+@media screen and (max-width: 900px) and (orientation: landscape) {
+    h1 {
+        font-size: 35px;
+    }
+    
+    .pictures {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .item {
+        width: 100px;
+        height: 100px;
+    }
+    
+    ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    a {
+        font-size: 30px;
+    }
+    
+    .pos1, .pos2, .pos3 {
+        position: absolute;
+    }
+    
+    .pos1 {
+        left: 5%;
+        top: 40%;
+    }
+    
+    .pos2 {
+        left: 45%;
+        top: 70%;
+    }
+    
+    .pos3 {
+        left: 85%;
+        top: 45%;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) and (orientation: portrait) {
+    .pictures {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    
+    .item {
+        width: 170px;
+        height: 170px;
+    }
+    
+    ul {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    h1 {
+        font-size: 100px;
+    }
+    
+    .item {
+        width: 250px;
+        height: 250px;
+        border-radius: 50px;
+    }
+    
+    a {
+        font-size: 60px;
+    }
+    
+    .heart1 { font-size: 60px; }
+    .heart2 { font-size: 38px; }
+    .heart3 { font-size: 70px; }
+    .heart4 { font-size: 32px; }
+    .heart5 { font-size: 50px; }
+    .heart6 { font-size: 42px; }
+    .heart7 { font-size: 65px; }
+    .heart8 { font-size: 36px; }
+    .heart9 { font-size: 75px; }
+    .heart10 { font-size: 45px; }
+    .heart11 { font-size: 55px; }
+    .heart12 { font-size: 39px; }
+    .heart13 { font-size: 68px; }
+    .heart14 { font-size: 43px; }
+}
